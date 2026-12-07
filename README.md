@@ -1,79 +1,31 @@
-# INF Essential
+# INF. STUDIO
 
-INF Essential is a design intelligence reference repository for architecture, interiors, interaction design, HCI, creative technology, and AI-assisted design.
+![INF. STUDIO logo lockup](brand/assets/inf-lockup.png)
 
-Its job is to collect, filter, and organize high-signal design knowledge before selected workflows are promoted into dedicated skills.
+INF. STUDIO works across architecture, interiors, brand, interaction, and product design. This public repository brings together the studio's brand assets, design practice, research, and agent skills. It continues the design intelligence library originally published as INF Essential.
 
-**The first promoted skill is [`trend-article`](SKILL.md)** — it turns sourced design/tech news into a cited topic shortlist, then a multilingual article draft with license-checked image suggestions.
+## Studio Repository V1.0.0
 
-## Current Status
+| Section | Contents |
+| --- | --- |
+| [Brand](brand/) | Logo files and usage guidelines |
+| [Studio](studio/) | Studio profile and public scope |
+| [Portfolio](portfolio/) | Published work and case study criteria |
+| [Standards](standards/) | Public documentation and asset standards |
+| [Methodology](methodology/) | Research and review workflows |
+| [Research](research/) | Design intelligence, sources, and evaluation templates |
+| [Skills](skills/) | Agent skill catalog and installation |
 
-Maintenance status: **active — first skill promoted**.
+## Install trend-article
 
-The repository previously contained only a short README. It has since been rebuilt as a structured design intelligence library with:
+Use [the root SKILL.md](SKILL.md) as the skill entry point. For manual installation, clone the repository and copy its contents, excluding `.git`, into a folder named `trend-article` under your agent's skills directory. Keeping the repository layout also gives the agent access to the [starter sources](references/sources-list.md) and [research workflow](workflows/weekly-review.md). The skill version is listed in its own front matter.
 
-- Source tracking (`sources/`, `references/sources-list.md`)
-- Weekly review workflow
-- Evaluation templates
-- Promotion criteria for future agent skills
-- One promoted skill: `trend-article` (v0.1.0, imported from the Obsidian draft)
-
-## Scope
-
-INF Essential focuses on durable design intelligence rather than random inspiration.
-
-Included:
-
-- Architecture and spatial design research
-- Interior design systems and material references
-- Product, interaction, and HCI patterns
-- AI-assisted design workflows
-- Visual research, precedents, and critique frameworks
-- Tools, datasets, and public references that can support design work
-
-Out of scope:
-
-- Unverified trend reposts
-- Pure moodboard collections without analysis
-- Private copyrighted source dumps
-- Tool installation scripts
-- Agent instructions that are not ready for operational use
-
-## Repository Structure
-
-```text
-SKILL.md                 Promoted skill: trend-article
-sources/
-  README.md              Curated source categories and collection rules
-references/
-  sources-list.md        Starter source list for trend-article (expand to 34)
-workflows/
-  weekly-review.md       Repeatable review workflow for new findings
-templates/
-  source-card.md         Template for evaluating individual sources
+```sh
+git clone https://github.com/Jorgut/inf-studio.git
 ```
 
-## How To Use
-
-Use this repository as a staging ground before turning design knowledge into skills.
-
-1. Add promising sources to the relevant source category.
-2. Review them with the weekly workflow.
-3. Summarize useful lessons using the source-card template.
-4. Promote only repeatable, high-value workflows into a dedicated `SKILL.md`.
-
-## Promotion Criteria
-
-A topic is ready to become a skill when it has:
-
-- A clear user trigger
-- A repeatable design workflow
-- Evidence-based checks or rubrics
-- Examples that transfer across projects
-- Safety and copyright boundaries
-
-Until then, it should remain here as research material.
+The previous repository address was `Jorgut/INF-Essential-SKILL`. Use the [current repository address](https://github.com/Jorgut/inf-studio) for new references.
 
 ## License
 
-See `LICENSE`.
+See [LICENSE](LICENSE).
